@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sohan Sai Jampala | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background-color: #004aad;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #003580;
+        }
+        nav a {
+            color: #fff;
+            padding: 14px 20px;
+            text-decoration: none;
+        }
+        nav a:hover {
+            background-color: #002050;
+        }
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+        h2 {
+            border-bottom: 2px solid #004aad;
+            padding-bottom: 5px;
+        }
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .skill-box {
+            flex: 1 1 200px;
+            margin: 10px;
+            padding: 15px;
+            background: #fff;
+            border-radius: 5px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        .project, .experience {
+            background: #fff;
+            margin: 10px 0;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        .project-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+        .project-gallery img {
+            width: 100%;
+            border-radius: 5px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #004aad;
+            color: #fff;
+        }
+        footer a {
+            color: #ffd700;
+        }
+            /* Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 14px;
+            margin-top: 10px;
+        }
+        .gallery figure {
+            margin: 0;
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            cursor: zoom-in;
+        }
+        .gallery img { width: 100%; height: 180px; object-fit: cover; display: block; }
+        .gallery figcaption { padding: 10px 12px; font-size: 0.95rem; }
+        /* Lightbox */
+        .lightbox {
+            position: fixed; inset: 0; background: rgba(0,0,0,0.85);
+            display: none; align-items: center; justify-content: center; z-index: 9999;
+        }
+        .lightbox.open { display: flex; }
+        .lightbox img { max-width: 90vw; max-height: 85vh; border-radius: 10px; }
+        .lightbox .meta { color: #fff; margin-top: 10px; text-align: center; font-size: 0.95rem; }
+        .lightbox .close { position: absolute; top: 18px; right: 24px; font-size: 28px; color: #fff; cursor: pointer; }
+        .badge { display: inline-block; padding: 3px 8px; border-radius: 999px; background:#eef; color:#224; font-size: 12px; margin-left: 6px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Sohan Sai Jampala</h1>
+    <p>Biomedical Engineering | Data Analytics | AI/ML | DevOps</p>
+    <p><a href="mailto:sjampala@purdue.edu" style="color:white;">sjampala@purdue.edu</a> | <a href="https://www.linkedin.com/in/sohan-sai-jampala-5b412b181/" style="color:white;">LinkedIn</a></p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#leadership">Leadership</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>Master’s student in Biomedical Engineering at Purdue University with strong skills in data analytics, machine learning, and DevOps. Experienced in clinical data handling, automation, and biomedical device design. Passionate about applying technology to improve healthcare outcomes.</p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="skill-box"><strong>Programming & Data:</strong><br>Python, R Studio, SAS, SQL, Shell Scripting, NLP, Keras, TensorFlow</div>
+        <div class="skill-box"><strong>Simulation & Design:</strong><br>MATLAB, COMSOL Multiphysics, NI Multisim, PSpice, SketchUp</div>
+        <div class="skill-box"><strong>DevOps & Automation:</strong><br>Docker, Jenkins, Selenium Automation</div>
+        <div class="skill-box"><strong>Regulatory:</strong><br>GDP, FDA, ICH Guidelines, HIPAA</div>
+        <div class="skill-box"><strong>Soft Skills:</strong><br>Communication, Leadership, Adaptability, Organization</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Academic Projects</h2>
+    <div class="project">
+        <h3>Portable Reading Device for the Visually Impaired</h3>
+        <p>Designed a Raspberry Pi-based device integrating image processing and OCR to assist visually impaired users. Enabled real-time text-to-speech conversion and obstacle detection for enhanced accessibility.</p>
+        <div class="project-gallery">
+            <img src="images/reading_device1.jpg" alt="Portable Reading Device prototype">
+            <img src="images/reading_device2.jpg" alt="Device components and assembly">
+        </div>
+    </div>
+    <div class="project">
+        <h3>Categorization of Dementia – Deep Learning Approach</h3>
+        <p>Developed a neural network to classify MRI brain scans into four dementia stages, achieving up to 75% accuracy. Applied deep learning and image preprocessing techniques for medical diagnostics support.</p>
+        <div class="project-gallery">
+            <img src="images/dementia_model1.jpg" alt="Sample MRI scan input">
+            <img src="images/dementia_model2.jpg" alt="Model classification output visualization">
+        </div>
+    </div>
+    <section id="gallery">
+        <h2>Project Image Gallery</h2>
+        <p>Add real photos, diagrams, or screenshots for each project. These placeholders can be replaced with your images later.</p>
+        <div class="gallery" id="galleryGrid">
+            <figure data-title="Portable Reading Device – OCR Pipeline" data-tech="Python, OpenCV, Raspberry Pi">
+                <img src="https://picsum.photos/seed/ocr/600/400" alt="Portable Reading Device OCR pipeline" loading="lazy">
+                <figcaption>
+                    Portable Reading Device – OCR Pipeline
+                    <span class="badge">Python</span><span class="badge">OpenCV</span><span class="badge">Raspberry Pi</span>
+                </figcaption>
+            </figure>
+            <figure data-title="Obstacle Detection – Ultrasonic & Feedback" data-tech="Sensor fusion, GPIO">
+                <img src="https://picsum.photos/seed/ultrasonic/600/400" alt="Ultrasonic obstacle detection module" loading="lazy">
+                <figcaption>
+                    Obstacle Detection – Ultrasonic & Feedback
+                    <span class="badge">Sensors</span><span class="badge">GPIO</span>
+                </figcaption>
+            </figure>
+            <figure data-title="Dementia MRI – Axial Slice Classification" data-tech="TensorFlow, CNN">
+                <img src="https://picsum.photos/seed/mri/600/400" alt="MRI axial slice classification" loading="lazy">
+                <figcaption>
+                    Dementia MRI – Axial Slice Classification
+                    <span class="badge">TensorFlow</span><span class="badge">CNN</span>
+                </figcaption>
+            </figure>
+            <figure data-title="Pfizer – TLF Automation Workflow" data-tech="Python, Selenium, SAS">
+                <img src="https://picsum.photos/seed/tlf/600/400" alt="Automation workflow diagram" loading="lazy">
+                <figcaption>
+                    Pfizer – TLF Automation Workflow
+                    <span class="badge">Python</span><span class="badge">Selenium</span><span class="badge">SAS</span>
+                </figcaption>
+            </figure>
+            <figure data-title="OSI Digital – CI/CD Containers" data-tech="Docker, Jenkins">
+                <img src="https://picsum.photos/seed/docker/600/400" alt="Docker & Jenkins pipeline" loading="lazy">
+                <figcaption>
+                    OSI Digital – CI/CD Containers
+                    <span class="badge">Docker</span><span class="badge">Jenkins</span>
+                </figcaption>
+            </figure>
+        </div>
+        <div class="lightbox" id="lightbox" aria-hidden="true">
+            <span class="close" id="lbClose" aria-label="Close">&times;</span>
+            <div class="content">
+                <img id="lbImg" alt="Expanded project image" />
+                <div class="meta" id="lbMeta"></div>
+            </div>
+        </div>
+    </section>
+
+<section id="experience">
+    <h2>Professional Experience</h2>
+    <div class="experience">
+        <h3>DevOps Intern – OSI Digital</h3>
+        <p>Deployed Docker containers, automated workflows using Python/Shell, and maintained CI/CD pipelines to improve client delivery efficiency.</p>
+    </div>
+    <div class="experience">
+        <h3>Statistical Programming Intern – Pfizer Healthcare India</h3>
+        <p>Processed and visualized clinical data using SAS and R Studio. Developed Python-Selenium automation to streamline data reporting workflows, reducing manual processing time significantly.</p>
+    </div>
+</section>
+
+<section id="leadership">
+    <h2>Leadership & Achievements</h2>
+    <ul>
+        <li>Technical Head – Global Leaders’ Forum (Organized TEDxPSGTECH, The Summit, YLGC MUN)</li>
+        <li>IEEE PSG Tech Chapter – contributed to innovative device designs</li>
+        <li>Multiple MUN awards and chaired YLGC MUN</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:sjampala@purdue.edu">sjampala@purdue.edu</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/sohan-sai-jampala-5b412b181/">sohan-sai-jampala</a></p>
+</section>
+
+<footer>
+    <p>&copy; 2025 Sohan Sai Jampala | Designed for professional showcase</p>
+<script>
+    // Simple lightbox for gallery
+    const grid = document.getElementById('galleryGrid');
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbMeta = document.getElementById('lbMeta');
+    const lbClose = document.getElementById('lbClose');
+
+    if (grid && lb) {
+        grid.addEventListener('click', (e) => {
+            const fig = e.target.closest('figure');
+            if (!fig) return;
+            const img = fig.querySelector('img');
+            lbImg.src = img.src.replace(/\/600\/400$/, '/1200/800');
+            const title = fig.dataset.title || img.alt || '';
+            const tech = fig.dataset.tech ? ` • ${fig.dataset.tech}` : '';
+            lbMeta.textContent = `${title}${tech}`;
+            lb.classList.add('open');
+            lb.setAttribute('aria-hidden', 'false');
+        });
+
+        lbClose.addEventListener('click', () => {
+            lb.classList.remove('open');
+            lb.setAttribute('aria-hidden', 'true');
+            lbImg.src = '';
+        });
+        lb.addEventListener('click', (e) => {
+            if (e.target === lb) lbClose.click();
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && lb.classList.contains('open')) lbClose.click();
+        });
+    }
+</script>
+
+</footer>
+
+</body>
+</html>
